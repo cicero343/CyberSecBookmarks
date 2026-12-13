@@ -134,6 +134,8 @@ This will print a list as shown below:
 <a href="https://explore.whatismybrowser.com/useragents/explore/">WhatIsMyBrowser | User Agent Database</a><br>
 <a href="https://www.malwarebytes.com/digital-footprint-app-v2">Malwarebytes | Digital Footprint & Data Breach Scan</a><br>
 <a href="https://publicwww.com/">PublicWWW | Source Code Search Engine</a><br>
+<a href="https://usersearch.com/">UserSearch - Advanced OSINT and User Investigation Platform</a><br>
+<a href="https://www.peoplefinder.com/">People Finder - People Search, Background Checks & Phone Number Lookup</a><br>
  
 <h3>Hashing / Encryption</h3>
  
@@ -162,7 +164,6 @@ This will print a list as shown below:
  
 <a href="https://www.wappalyzer.com/">Find out what websites are built with - Wappalyzer</a><br>
 <a href="https://builtwith.com/">BuiltWith Technology Lookup</a><br>
-<a href="https://www.peoplefinder.com/">People Finder - People Search, Background Checks & Phone Number Lookup</a><br>
 <a href="https://www.talosintelligence.com/reputation_center">IP and Domain Intelligence Center || Cisco Talos Intelligence Group - Comprehensive Threat Intelligence</a><br>
 <a href="https://whois.domaintools.com/">DomainTools | Whois Lookup, Domain & IP Search</a><br>
 <a href="https://www.robtex.com/">Robtex | DNS, IP & Network Intelligence</a><br>
