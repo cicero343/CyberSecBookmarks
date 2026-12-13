@@ -163,6 +163,7 @@ This will print a list as shown below:
 <a href="https://www.wappalyzer.com/">Find out what websites are built with - Wappalyzer</a><br>
 <a href="https://builtwith.com/">BuiltWith Technology Lookup</a><br>
 <a href="https://www.peoplefinder.com/">People Finder - People Search, Background Checks & Phone Number Lookup</a><br>
+<a href="https://usersearch.com/">UserSearch - Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.</a><br>
 <a href="https://www.talosintelligence.com/reputation_center">IP and Domain Intelligence Center || Cisco Talos Intelligence Group - Comprehensive Threat Intelligence</a><br>
 <a href="https://whois.domaintools.com/">DomainTools | Whois Lookup, Domain & IP Search</a><br>
 <a href="https://www.robtex.com/">Robtex | DNS, IP & Network Intelligence</a><br>
